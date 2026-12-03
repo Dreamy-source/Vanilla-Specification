@@ -8,12 +8,10 @@ Regfile (Register File) - один из главных модулей проце
 Чтение из регистра работает без портов контроля типа *write*/*read*, данные отправляются в порт *rdata0, rdata1* синхронно. Для чтения одного из регистров требуется его адрес. Данные для чтения по адресу отправляются в порт *raddr0, raddr1*.
 
 #regfile/rtl
-#:
-	*waddr, raddr0, raddr1*: 5 бит (вход)
-	*wdata*: 32 бит (вход)
-	*rdata0, rdata1*: 32 бит (выход)
-##:
-	*waddr: write address*
-	*raddr: read address*
-	*rdata: read data*
+*waddr, raddr0, raddr1*: 5 бит (вход)
+*wdata*: 32 бит (вход)
+*rdata0, rdata1*: 32 бит (выход)
 
+*waddr: write address*
+*raddr: read address*
+*rdata: read data*

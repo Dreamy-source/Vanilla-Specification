@@ -5,6 +5,5 @@ Counter - периферийный модуль процессора, отвеч
 2. Advanced - идентичная логика, что и у Common, но с важным отличием: порт *advanced_target*, отвечающий за задание границы счета. За регистр хранения счета тактов отвечает *advanced_count*, он начинает инкрементироватся на 1, при сигнале *advanced_enable*, и пока не достигнет *advanced_target* продолжит инкрементироватся, после этого - сбросит насчитаное значение в 0.
 
 #counter/rtl
-#:
-	*enable, reset, advanced_enable, advanced_reset*: 1 бит
-	*count, advanced_count, advanced_target*: 32 бит
+*enable, reset, advanced_enable, advanced_reset*: 1 бит
+*count, advanced_count, advanced_target*: 32 бит

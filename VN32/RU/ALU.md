@@ -28,11 +28,10 @@ ALU (Arithmetic Logic Unit) - один из главных модулей про
 * В случае неверного кода операции - ALU отдаст исключение *OE#* (Invalid Opcode), после этого анулирует результат в порту *res*, после этого продолжить работать в штатном режиме.
 
 #alu/rtl
-#:
-	*operation* : 8 бит (вход)
-	*a, b*: 32 бит (вход)
-	*res*: 32 бит (выход)
-	*dz, ov, om*: 1 бит (выход)
-##:
-	*res*: result
-	*BIR*: Base Instruction Range
+*operation* : 8 бит (вход)
+*a, b*: 32 бит (вход)
+*res*: 32 бит (выход)
+*dz, ov, om*: 1 бит (выход)
+
+*res*: result
+*BIR*: Base Instruction Range
