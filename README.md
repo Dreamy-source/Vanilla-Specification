@@ -1,1 +1,0 @@
-# Vanilla-s-Global-Specification
